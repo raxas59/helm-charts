@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  hello-world:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-02-18T03:21:18.512007307Z"
+    description: A Helm chart for Kubernetes
+    digest: 7ec1ae41bfdbdeeca896c18010cbb58be270fdfbe8ca71027649985e2724964a
+    name: hello-world
+    type: application
+    urls:
+    - https://raxas59.github.io/helm-charts/hello-world-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-02-18T03:21:18.511087491Z"
